@@ -1264,6 +1264,9 @@ data:extend({
     working_sound = sounds.train_wagon_wheels,
     impact_category = "metal-large",
     water_reflection = locomotive_reflection(),
+    -- the engine defaults differ from the base fluid wagon and leave some pumps out of reach
+    base_valve_z_offset_projected_when_horizontal = -1.4,
+    base_valve_z_offset_projected_when_vertical = -1.55,
   },
 
   {
@@ -1541,5 +1544,8 @@ data:extend({
     working_sound = sounds.train_wagon_wheels,
     impact_category = "metal-large",
     water_reflection = locomotive_reflection(),
+    -- the engine defaults differ from the base fluid wagon and leave some pumps out of reach
+    base_valve_z_offset_projected_when_horizontal = -1.4,
+    base_valve_z_offset_projected_when_vertical = -1.55,
   },
 })
